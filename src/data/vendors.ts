@@ -1,0 +1,117 @@
+import { Vendor } from './types';
+
+export const vendors: Vendor[] = [
+  {
+    id: 'v1',
+    slug: 'artisan-home-decor',
+    name: 'Artisan Home Décor',
+    logo: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=100&h=100&fit=crop',
+    coverImage: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=400&fit=crop',
+    description: 'Handcrafted home décor pieces made with love. We specialize in sustainable materials and timeless designs that bring warmth to any space.',
+    rating: 4.9,
+    reviewCount: 1247,
+    isVerified: true,
+    joinedDate: '2021-03-15',
+    location: 'Portland, OR',
+    shippingSpeed: 'Fast',
+    responseTime: '< 1 hour',
+    policies: {
+      shipping: 'Free shipping on orders over $50. Most items ship within 1-2 business days.',
+      returns: '30-day hassle-free returns. Items must be unused and in original packaging.',
+    },
+    topCategories: ['Home Décor', 'Candles', 'Wall Art'],
+    totalSales: 8432,
+  },
+  {
+    id: 'v2',
+    slug: 'tech-essentials-co',
+    name: 'Tech Essentials Co.',
+    logo: 'https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=100&h=100&fit=crop',
+    coverImage: 'https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1200&h=400&fit=crop',
+    description: 'Your one-stop shop for premium tech accessories. Quality products, competitive prices, and exceptional customer service.',
+    rating: 4.7,
+    reviewCount: 2891,
+    isVerified: true,
+    joinedDate: '2020-08-22',
+    location: 'San Francisco, CA',
+    shippingSpeed: 'Fast',
+    responseTime: '< 2 hours',
+    policies: {
+      shipping: 'Free expedited shipping on all orders. Same-day dispatch for orders before 2 PM.',
+      returns: '60-day return policy. Full refund or exchange guaranteed.',
+    },
+    topCategories: ['Electronics', 'Accessories', 'Gadgets'],
+    totalSales: 15678,
+  },
+  {
+    id: 'v3',
+    slug: 'green-living-goods',
+    name: 'Green Living Goods',
+    logo: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=100&h=100&fit=crop',
+    coverImage: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&h=400&fit=crop',
+    description: 'Eco-friendly products for conscious consumers. Every purchase plants a tree. Join us in making the world greener.',
+    rating: 4.8,
+    reviewCount: 956,
+    isVerified: true,
+    joinedDate: '2022-01-10',
+    location: 'Austin, TX',
+    shippingSpeed: 'Standard',
+    responseTime: '< 4 hours',
+    policies: {
+      shipping: 'Carbon-neutral shipping. Free on orders over $35.',
+      returns: '45-day eco-friendly return policy. We recycle returned items.',
+    },
+    topCategories: ['Sustainable', 'Kitchen', 'Personal Care'],
+    totalSales: 4521,
+  },
+  {
+    id: 'v4',
+    slug: 'fashion-forward',
+    name: 'Fashion Forward',
+    logo: 'https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=100&h=100&fit=crop',
+    coverImage: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&h=400&fit=crop',
+    description: 'Trendy fashion pieces at affordable prices. Stay ahead of the curve with our curated collection of styles.',
+    rating: 4.5,
+    reviewCount: 3412,
+    isVerified: false,
+    joinedDate: '2021-11-05',
+    location: 'New York, NY',
+    shippingSpeed: 'Standard',
+    responseTime: '< 6 hours',
+    policies: {
+      shipping: 'Standard shipping $4.99. Free on orders over $75.',
+      returns: '14-day return window. Original tags must be attached.',
+    },
+    topCategories: ['Clothing', 'Accessories', 'Shoes'],
+    totalSales: 12340,
+  },
+  {
+    id: 'v5',
+    slug: 'wellness-hub',
+    name: 'Wellness Hub',
+    logo: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=100&h=100&fit=crop',
+    coverImage: 'https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=1200&h=400&fit=crop',
+    description: 'Premium wellness and self-care products. Nurture your body and mind with our carefully selected items.',
+    rating: 4.9,
+    reviewCount: 782,
+    isVerified: true,
+    joinedDate: '2022-06-18',
+    location: 'Los Angeles, CA',
+    shippingSpeed: 'Fast',
+    responseTime: '< 1 hour',
+    policies: {
+      shipping: 'Free shipping on all orders. Discreet packaging available.',
+      returns: '30-day satisfaction guarantee. No questions asked.',
+    },
+    topCategories: ['Wellness', 'Skincare', 'Fitness'],
+    totalSales: 3210,
+  },
+];
+
+export const getVendorById = (id: string): Vendor | undefined => {
+  return vendors.find(v => v.id === id);
+};
+
+export const getVendorBySlug = (slug: string): Vendor | undefined => {
+  return vendors.find(v => v.slug === slug);
+};
